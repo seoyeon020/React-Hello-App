@@ -21,7 +21,7 @@ const MyComponentFunc = ({name,children}) => {
     //Event Handler 함수 (...펼침연산자)
     const handleChange = (e) => {
         setInputs({
-            ...inputs,
+            ...inputs, //속성 유지 
             [e.target.name]: e.target.value
         });
     }
